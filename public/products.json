@@ -1,5 +1,219 @@
 [
   {
+    "id": 56,
+    "name": "PL2.5 PLUS V2 MODEL",
+    "category": "Écrans LED",
+    "dimensions": "500 × 500 × 78mm",
+    "quantity": "294/368 modules standard + 26/32 modules cube",
+    "image": "/pl25-plus-v2.png",
+    "specifications": {
+      "pitch": "2.5mm",
+      "type": "INDOOR",
+      "resolutionModule": "200×200 pixels",
+      "disponibilite": "294/368 modules standard + 26/32 modules cube",
+      "taillePanneau": "500 × 500 × 78 mm",
+      "poidsPanneau": "7,8 kg",
+      "luminosite": "6400 cd/m²",
+      "consommation": "540 W max / 180 W moyen",
+      "surfaceDispo": "150m² (142m² standard + 8m² cube)"
+    },
+    "description": "Haute densité et flexibilité. Le PL2.5 Plus V2 offre une haute densité et une qualité d'image exceptionnelle."
+  },
+  {
+    "id": 57,
+    "name": "PL3.9W LITE V10",
+    "category": "Écrans LED",
+    "dimensions": "500 × 500 × 88mm",
+    "quantity": "454/568 modules standard + 26/32 modules cube",
+    "image": "/pl39w-lite-v10.png",
+    "specifications": {
+      "pitch": "3.9mm",
+      "type": "OUTDOOR",
+      "certification": "IP65",
+      "taillePanneau": "500 × 500 × 88 mm",
+      "poidsPanneau": "7,8 kg",
+      "luminosite": "4500 cd/m²",
+      "consommation": "570 W max / 190 W moyen",
+      "resolutionModule": "128×128 pixels",
+      "disponibilite": "454/568 modules standard + 26/32 modules cube",
+      "surfaceDispo": "150m² (142m² standard + 8m² cube)"
+    },
+    "description": "Durabilité et luminosité. Le modèle PL3.9W Lite V10 offre une luminosité exceptionnelle de 4500 nits, garantissant une visibilité optimale lors d'événements en plein air."
+  },
+  {
+    "id": 58,
+    "name": "FL2.9",
+    "category": "Écrans LED",
+    "dimensions": "500 × 500 × 80mm",
+    "quantity": "300 panneaux (75 m²)",
+    "image": "/fl29.png",
+    "specifications": {
+      "pitch": "2.9mm",
+      "type": "INDOOR / OUTDOOR",
+      "certification": "IP40/IP21",
+      "dimensionsPanneau": "500 × 500 × 80 mm",
+      "resolutionPanneau": "168 × 168 (28,224 pixels)",
+      "densitePixels": "115,000 pixels/m²",
+      "poidsPanneau": "8,0 kg",
+      "luminosite": "5000 cd/m²",
+      "consommation": "600 W/m² max / 200 W/m² moyenne",
+      "angleVision": "140° / 120° (H/V)",
+      "distanceMinVision": "2,9 m",
+      "quantiteModules": "300 panneaux (75 m²)"
+    },
+    "description": "Événements haut de gamme. Haute résolution et performance pour des événements indoor et outdoor."
+  },
+  {
+    "id": 49,
+    "name": "DUAL-BARREL LED CO2 JET",
+    "category": "Effets Spéciaux",
+    "dimensions": "Hauteur de pulvérisation: 8-10m | Angle: 180° réglable",
+    "quantity": 1,
+    "image": "/co2-jet.png",
+    "specifications": {
+      "hauteurPulverisation": "8-10 mètres",
+      "angle": "180 degrés réglable",
+      "tension": "110V AC, 50/60Hz",
+      "puissanceMax": "90W",
+      "controle": "DMX512",
+      "canauxDMX": 6,
+      "pressionMax": "1600 Psi",
+      "poidsNet": "7.3 kg",
+      "poidsBrut": "11 kg",
+      "sourceLED": "3W RGB × 18pcs"
+    },
+    "description": "Conception unique de la double buse LED avec jet cluster double tube. La sortie de fumée peut atteindre jusqu'à 8-10 mètres. Livré avec traitement silencieux."
+  },
+  {
+    "id": 50,
+    "name": "MACHINE À CONFETTIS",
+    "category": "Effets Spéciaux",
+    "dimensions": "54 × 29 × 68,5cm",
+    "quantity": 1,
+    "image": "/confetti-machine.png",
+    "specifications": {
+      "hauteurProjection": "10-13 mètres",
+      "couverture": "200-300 m² en extérieur",
+      "controle": "DMX, commande électronique, télécommande",
+      "canauxDMX": 1,
+      "capaciteConfettis": {
+        "sequins": "Environ 2 kg",
+        "papier": "Environ 1 kg"
+      },
+      "reglageAngle": "Ajustable de 45° à 90°",
+      "dimensionsSansRones": "54 × 29 × 63,5 cm (avec roues)",
+      "dimensionsAvecCorne": "54 × 29 × 100,5 cm (avec roues)",
+      "dimensionsCorne": {
+        "longueur": "41 cm",
+        "diametreSortie": "20 cm"
+      },
+      "poids": "21 kg"
+    },
+    "description": "Machine à confettis haute performance avec projection jusqu'à 13 mètres et couverture de 200-300 m² en extérieur."
+  },
+  {
+    "id": 51,
+    "name": "3500W DRY ICE MACHINE",
+    "category": "Effets Spéciaux",
+    "dimensions": "49 × 45 × 46,5cm",
+    "quantity": 1,
+    "image": "/dry-ice-machine.png",
+    "specifications": {
+      "couverture": "50-100 m²",
+      "tension": "AC 110V-220V, 50Hz/60Hz",
+      "puissanceMax": {
+        "220V": "3500W",
+        "110V": "2000W"
+      },
+      "controle": "Manuel",
+      "canalDMX": "—",
+      "tempsPrechauffage": {
+        "3500W": "15-19 minutes",
+        "2000W": "20-25 minutes"
+      },
+      "poidsNet": "8,85 kg",
+      "dimensions": "49 × 45 × 46,5 cm"
+    },
+    "description": "Machine à glace sèche haute performance pour effets de fumée lourde avec couverture de 50-100 m²."
+  },
+  {
+    "id": 52,
+    "name": "LANCE-FLAMMES HAUTE PERFORMANCE",
+    "category": "Effets Spéciaux",
+    "dimensions": "46 × 33 × 38,7cm",
+    "quantity": 1,
+    "image": "/flame-thrower.png",
+    "specifications": {
+      "hauteurFlammes": "8 à 10 mètres",
+      "angle": "180° (manuel)",
+      "puissance": "300W",
+      "tension": "AC 100V-240V, 50Hz/60Hz",
+      "controle": "DMX, 6 canaux",
+      "sourceCombustible": "Isopropanol / Isopar G, H, L, M / Diesel (non inclus)",
+      "poidsNet": "21 kg",
+      "dimensionsProduit": "46 × 33 × 38,7 cm",
+      "dimensionsCoffret": "53,5 × 39,5 × 48,5 cm (avec roulettes)"
+    },
+    "description": "Lance-flammes haute performance avec flammes pouvant atteindre 8 à 10 mètres. Contrôle DMX 6 canaux avec angle réglable manuellement à 180°."
+  },
+  {
+    "id": 53,
+    "name": "MACHINE À ÉTINCELLES FROIDES",
+    "category": "Effets Spéciaux",
+    "dimensions": "22 × 25 × 31cm",
+    "quantity": 1,
+    "image": "/spark-machine.png",
+    "specifications": {
+      "hauteurEtincelles": "3 à 6 mètres",
+      "angle": "Vertical",
+      "tension": "AC 110V / 220V, 50Hz/60Hz",
+      "puissanceMax": "900W",
+      "sourceEtincelles": "Poudre d'étincelles froides (2 types au choix)",
+      "controle": "DMX / Télécommande",
+      "canauxDMX": 2,
+      "poids": "7,8 kg",
+      "dimensions": "22 × 25 × 31 cm"
+    },
+    "description": "Machine à étincelles froides haute performance avec projection verticale de 3 à 6 mètres. Contrôle DMX ou télécommande."
+  },
+  {
+    "id": 54,
+    "name": "AIR FORCE ONE AF1 MARTIN",
+    "category": "Effets Spéciaux",
+    "dimensions": "—",
+    "quantity": 1,
+    "image": "/air-force-one.png",
+    "specifications": {
+      "debit": "1600 m³/h",
+      "moteur": "12\" scellé - Résistant à l'humidité",
+      "vitesse": "Variable, plage réglable et contrôlable",
+      "activation": "Instant On",
+      "dmx": "Intégré",
+      "telecommande": "Analogique avec minuterie incluse",
+      "niveauBruit": "70 dBA"
+    },
+    "description": "Ventilateur à commande DMX pour machine à fumée/brouillard. Moteur scellé de 12\" résistant à l'humidité avec vitesse variable et activation instantanée."
+  },
+  {
+    "id": 55,
+    "name": "ANTARI HZ 350",
+    "category": "Effets Spéciaux",
+    "dimensions": "491 × 273 × 315mm",
+    "quantity": 1,
+    "image": "/antari-hz350.png",
+    "specifications": {
+      "puissance": "240V AC, 50Hz",
+      "sortie": "56 m³/min",
+      "capaciteReservoir": "2,5 L",
+      "consommationFluide": "21 heures par litre",
+      "pressionAir": "30 psi",
+      "dmx": "Intégrée",
+      "poids": "14,2 kg",
+      "dimensions": "491 × 273 × 315mm"
+    },
+    "description": "Machine à brouillard ANTARI HZ 350 avec contrôle DMX, affichage LCD clair et fonctionnement silencieux. Sortie de 56 m³/min."
+  },
+  {
     "id": 1,
     "name": "COMPTOIR VISAGE",
     "dimensions": "Validation gabarit",
@@ -334,219 +548,5 @@
     "dimensions": "L140*H85*P80",
     "quantity": 6,
     "image": "https://images.unsplash.com/photo-1553696590-4b3f68898333?w=1200&h=1200&fit=crop"
-  },
-  {
-    "id": 49,
-    "name": "DUAL-BARREL LED CO2 JET",
-    "category": "Effets Spéciaux",
-    "dimensions": "Hauteur de pulvérisation: 8-10m | Angle: 180° réglable",
-    "quantity": 1,
-    "image": "/co2-jet.png",
-    "specifications": {
-      "hauteurPulverisation": "8-10 mètres",
-      "angle": "180 degrés réglable",
-      "tension": "110V AC, 50/60Hz",
-      "puissanceMax": "90W",
-      "controle": "DMX512",
-      "canauxDMX": 6,
-      "pressionMax": "1600 Psi",
-      "poidsNet": "7.3 kg",
-      "poidsBrut": "11 kg",
-      "sourceLED": "3W RGB × 18pcs"
-    },
-    "description": "Conception unique de la double buse LED avec jet cluster double tube. La sortie de fumée peut atteindre jusqu'à 8-10 mètres. Livré avec traitement silencieux."
-  },
-  {
-    "id": 50,
-    "name": "MACHINE À CONFETTIS",
-    "category": "Effets Spéciaux",
-    "dimensions": "54 × 29 × 68,5cm",
-    "quantity": 1,
-    "image": "/confetti-machine.png",
-    "specifications": {
-      "hauteurProjection": "10-13 mètres",
-      "couverture": "200-300 m² en extérieur",
-      "controle": "DMX, commande électronique, télécommande",
-      "canauxDMX": 1,
-      "capaciteConfettis": {
-        "sequins": "Environ 2 kg",
-        "papier": "Environ 1 kg"
-      },
-      "reglageAngle": "Ajustable de 45° à 90°",
-      "dimensionsSansRones": "54 × 29 × 63,5 cm (avec roues)",
-      "dimensionsAvecCorne": "54 × 29 × 100,5 cm (avec roues)",
-      "dimensionsCorne": {
-        "longueur": "41 cm",
-        "diametreSortie": "20 cm"
-      },
-      "poids": "21 kg"
-    },
-    "description": "Machine à confettis haute performance avec projection jusqu'à 13 mètres et couverture de 200-300 m² en extérieur."
-  },
-  {
-    "id": 51,
-    "name": "3500W DRY ICE MACHINE",
-    "category": "Effets Spéciaux",
-    "dimensions": "49 × 45 × 46,5cm",
-    "quantity": 1,
-    "image": "/dry-ice-machine.png",
-    "specifications": {
-      "couverture": "50-100 m²",
-      "tension": "AC 110V-220V, 50Hz/60Hz",
-      "puissanceMax": {
-        "220V": "3500W",
-        "110V": "2000W"
-      },
-      "controle": "Manuel",
-      "canalDMX": "—",
-      "tempsPrechauffage": {
-        "3500W": "15-19 minutes",
-        "2000W": "20-25 minutes"
-      },
-      "poidsNet": "8,85 kg",
-      "dimensions": "49 × 45 × 46,5 cm"
-    },
-    "description": "Machine à glace sèche haute performance pour effets de fumée lourde avec couverture de 50-100 m²."
-  },
-  {
-    "id": 52,
-    "name": "LANCE-FLAMMES HAUTE PERFORMANCE",
-    "category": "Effets Spéciaux",
-    "dimensions": "46 × 33 × 38,7cm",
-    "quantity": 1,
-    "image": "/flame-thrower.png",
-    "specifications": {
-      "hauteurFlammes": "8 à 10 mètres",
-      "angle": "180° (manuel)",
-      "puissance": "300W",
-      "tension": "AC 100V-240V, 50Hz/60Hz",
-      "controle": "DMX, 6 canaux",
-      "sourceCombustible": "Isopropanol / Isopar G, H, L, M / Diesel (non inclus)",
-      "poidsNet": "21 kg",
-      "dimensionsProduit": "46 × 33 × 38,7 cm",
-      "dimensionsCoffret": "53,5 × 39,5 × 48,5 cm (avec roulettes)"
-    },
-    "description": "Lance-flammes haute performance avec flammes pouvant atteindre 8 à 10 mètres. Contrôle DMX 6 canaux avec angle réglable manuellement à 180°."
-  },
-  {
-    "id": 53,
-    "name": "MACHINE À ÉTINCELLES FROIDES",
-    "category": "Effets Spéciaux",
-    "dimensions": "22 × 25 × 31cm",
-    "quantity": 1,
-    "image": "/spark-machine.png",
-    "specifications": {
-      "hauteurEtincelles": "3 à 6 mètres",
-      "angle": "Vertical",
-      "tension": "AC 110V / 220V, 50Hz/60Hz",
-      "puissanceMax": "900W",
-      "sourceEtincelles": "Poudre d'étincelles froides (2 types au choix)",
-      "controle": "DMX / Télécommande",
-      "canauxDMX": 2,
-      "poids": "7,8 kg",
-      "dimensions": "22 × 25 × 31 cm"
-    },
-    "description": "Machine à étincelles froides haute performance avec projection verticale de 3 à 6 mètres. Contrôle DMX ou télécommande."
-  },
-  {
-    "id": 54,
-    "name": "AIR FORCE ONE AF1 MARTIN",
-    "category": "Effets Spéciaux",
-    "dimensions": "—",
-    "quantity": 1,
-    "image": "/air-force-one.png",
-    "specifications": {
-      "debit": "1600 m³/h",
-      "moteur": "12\" scellé - Résistant à l'humidité",
-      "vitesse": "Variable, plage réglable et contrôlable",
-      "activation": "Instant On",
-      "dmx": "Intégré",
-      "telecommande": "Analogique avec minuterie incluse",
-      "niveauBruit": "70 dBA"
-    },
-    "description": "Ventilateur à commande DMX pour machine à fumée/brouillard. Moteur scellé de 12\" résistant à l'humidité avec vitesse variable et activation instantanée."
-  },
-  {
-    "id": 55,
-    "name": "ANTARI HZ 350",
-    "category": "Effets Spéciaux",
-    "dimensions": "491 × 273 × 315mm",
-    "quantity": 1,
-    "image": "/antari-hz350.png",
-    "specifications": {
-      "puissance": "240V AC, 50Hz",
-      "sortie": "56 m³/min",
-      "capaciteReservoir": "2,5 L",
-      "consommationFluide": "21 heures par litre",
-      "pressionAir": "30 psi",
-      "dmx": "Intégrée",
-      "poids": "14,2 kg",
-      "dimensions": "491 × 273 × 315mm"
-    },
-    "description": "Machine à brouillard ANTARI HZ 350 avec contrôle DMX, affichage LCD clair et fonctionnement silencieux. Sortie de 56 m³/min."
-  },
-  {
-    "id": 56,
-    "name": "PL2.5 PLUS V2 MODEL",
-    "category": "Écrans LED",
-    "dimensions": "500 × 500 × 78mm",
-    "quantity": "294/368 modules standard + 26/32 modules cube",
-    "image": "/pl25-plus-v2.png",
-    "specifications": {
-      "pitch": "2.5mm",
-      "type": "INDOOR",
-      "resolutionModule": "200×200 pixels",
-      "disponibilite": "294/368 modules standard + 26/32 modules cube",
-      "taillePanneau": "500 × 500 × 78 mm",
-      "poidsPanneau": "7,8 kg",
-      "luminosite": "6400 cd/m²",
-      "consommation": "540 W max / 180 W moyen",
-      "surfaceDispo": "150m² (142m² standard + 8m² cube)"
-    },
-    "description": "Haute densité et flexibilité. Le PL2.5 Plus V2 offre une haute densité et une qualité d'image exceptionnelle."
-  },
-  {
-    "id": 57,
-    "name": "PL3.9W LITE V10",
-    "category": "Écrans LED",
-    "dimensions": "500 × 500 × 88mm",
-    "quantity": "454/568 modules standard + 26/32 modules cube",
-    "image": "/pl39w-lite-v10.png",
-    "specifications": {
-      "pitch": "3.9mm",
-      "type": "OUTDOOR",
-      "certification": "IP65",
-      "taillePanneau": "500 × 500 × 88 mm",
-      "poidsPanneau": "7,8 kg",
-      "luminosite": "4500 cd/m²",
-      "consommation": "570 W max / 190 W moyen",
-      "resolutionModule": "128×128 pixels",
-      "disponibilite": "454/568 modules standard + 26/32 modules cube",
-      "surfaceDispo": "150m² (142m² standard + 8m² cube)"
-    },
-    "description": "Durabilité et luminosité. Le modèle PL3.9W Lite V10 offre une luminosité exceptionnelle de 4500 nits, garantissant une visibilité optimale lors d'événements en plein air."
-  },
-  {
-    "id": 58,
-    "name": "FL2.9",
-    "category": "Écrans LED",
-    "dimensions": "500 × 500 × 80mm",
-    "quantity": "300 panneaux (75 m²)",
-    "image": "/fl29.png",
-    "specifications": {
-      "pitch": "2.9mm",
-      "type": "INDOOR / OUTDOOR",
-      "certification": "IP40/IP21",
-      "dimensionsPanneau": "500 × 500 × 80 mm",
-      "resolutionPanneau": "168 × 168 (28,224 pixels)",
-      "densitePixels": "115,000 pixels/m²",
-      "poidsPanneau": "8,0 kg",
-      "luminosite": "5000 cd/m²",
-      "consommation": "600 W/m² max / 200 W/m² moyenne",
-      "angleVision": "140° / 120° (H/V)",
-      "distanceMinVision": "2,9 m",
-      "quantiteModules": "300 panneaux (75 m²)"
-    },
-    "description": "Événements haut de gamme. Haute résolution et performance pour des événements indoor et outdoor."
   }
 ]
