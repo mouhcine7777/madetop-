@@ -214,25 +214,11 @@
     "description": "Machine à brouillard ANTARI HZ 350 avec contrôle DMX, affichage LCD clair et fonctionnement silencieux. Sortie de 56 m³/min."
   },
   {
-    "id": 1,
-    "name": "COMPTOIR VISAGE",
-    "dimensions": "Validation gabarit",
-    "quantity": 5,
-    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200&h=1200&fit=crop"
-  },
-  {
     "id": 2,
     "name": "Pouf SAARINEN",
     "dimensions": "—",
     "quantity": 20,
     "image": "/saarinen.jpg"
-  },
-  {
-    "id": 3,
-    "name": "BAIGNOIRE",
-    "dimensions": "Petit (Qté: 10) | Grand (Qté: 5)",
-    "quantity": "10 + 5",
-    "image": "https://images.unsplash.com/photo-1620626011761-996317b8d101?w=1200&h=1200&fit=crop"
   },
   {
     "id": 4,
@@ -254,13 +240,6 @@
     "dimensions": "H: 43cm × Base: 22cm × Plateau: 46cm",
     "quantity": 15,
     "image": "/table-appoint.jpg"
-  },
-  {
-    "id": 7,
-    "name": "NOUVELLE GRANDE TABLE D'APPOINT",
-    "dimensions": "H: 52cm × Base: 39cm × Plateau: 60cm",
-    "quantity": 15,
-    "image": "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=1200&h=1200&fit=crop"
   },
   {
     "id": 8,
@@ -316,21 +295,21 @@
     "name": "TABLE CONSOLE",
     "dimensions": "Plateau: 122 × 70cm × H: 87cm",
     "quantity": 5,
-    "image": "https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?w=1200&h=1200&fit=crop"
+    "image": "/console.png"
   },
   {
     "id": 16,
     "name": "BISTROT CHIC",
     "dimensions": "Ø 80cm × H: 110cm",
     "quantity": 30,
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&h=1200&fit=crop"
+    "image": "/bistrotchic.png"
   },
   {
     "id": 17,
     "name": "TABLE VINTAGE",
     "dimensions": "Ø 150cm × H: 72cm",
     "quantity": 3,
-    "image": "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=1200&h=1200&fit=crop"
+    "image": "/tablevintge.png"
   },
   {
     "id": 18,
@@ -344,7 +323,7 @@
     "name": "ECHLOR",
     "dimensions": "Ø 47cm × H: 45cm",
     "quantity": 20,
-    "image": "https://images.unsplash.com/photo-1586158291800-2665f07bba79?w=1200&h=1200&fit=crop"
+    "image": "/eclore.png"
   },
   {
     "id": 20,
@@ -361,27 +340,6 @@
     "image": "/eline.png"
   },
   {
-    "id": 22,
-    "name": "VASE GRAND",
-    "dimensions": "Blanc / Noir / Beige 9001",
-    "quantity": 10,
-    "image": "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=1200&h=1200&fit=crop"
-  },
-  {
-    "id": 23,
-    "name": "VASE PETIT",
-    "dimensions": "Blanc / Noir / Beige 9001",
-    "quantity": 10,
-    "image": "https://images.unsplash.com/photo-1615486511484-92e172cc4fe0?w=1200&h=1200&fit=crop"
-  },
-  {
-    "id": 24,
-    "name": "ABAT-JOUR",
-    "dimensions": "Blanc / Noir / Beige 9001",
-    "quantity": 20,
-    "image": "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=1200&h=1200&fit=crop"
-  },
-  {
     "id": 25,
     "name": "CAGE OISEAU",
     "dimensions": "H: 90cm",
@@ -393,21 +351,21 @@
     "name": "CLOCHE",
     "dimensions": "Ø bas: 150cm × H: 172cm",
     "quantity": 10,
-    "image": "https://images.unsplash.com/photo-1563298723-dcfebaa392e3?w=1200&h=1200&fit=crop"
+    "image": "/cloche.png"
   },
   {
     "id": 27,
     "name": "CHICAGO",
     "dimensions": "Ø 80cm × H: 40cm",
     "quantity": 10,
-    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1200&h=1200&fit=crop"
+    "image": "/chicago.png"
   },
   {
     "id": 28,
     "name": "ASHTER",
     "dimensions": "Ø 50cm × H: 157cm",
     "quantity": 10,
-    "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=1200&h=1200&fit=crop"
+    "image": "/ashter.png"
   },
   {
     "id": 29,
@@ -421,14 +379,14 @@
     "name": "SHAKESPEARE",
     "dimensions": "48 × 32 × 108cm",
     "quantity": 1,
-    "image": "https://images.unsplash.com/photo-1580479776995-c08dba51cc26?w=1200&h=1200&fit=crop"
+    "image": "/shakespear.png"
   },
   {
     "id": 31,
     "name": "DE VINCI",
     "dimensions": "49 × 34 × 107cm",
     "quantity": 1,
-    "image": "https://images.unsplash.com/photo-1551191923-5e97ca6e07db?w=1200&h=1200&fit=crop"
+    "image": "/davinci.png"
   },
   {
     "id": 32,
@@ -456,35 +414,14 @@
     "name": "POT VISAGE",
     "dimensions": "65cm",
     "quantity": 5,
-    "image": "https://images.unsplash.com/photo-1493106819501-66d381c466f1?w=1200&h=1200&fit=crop"
-  },
-  {
-    "id": 36,
-    "name": "OURS",
-    "dimensions": "H: 170cm",
-    "quantity": 10,
-    "image": "https://images.unsplash.com/photo-1564419320461-6870880221ad?w=1200&h=1200&fit=crop"
-  },
-  {
-    "id": 37,
-    "name": "3 BALLONS",
-    "dimensions": "69 × 30 × 25cm",
-    "quantity": 10,
-    "image": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=1200&h=1200&fit=crop"
-  },
-  {
-    "id": 38,
-    "name": "POMME",
-    "dimensions": "Ø 60cm × H: 60cm",
-    "quantity": 5,
-    "image": "https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=1200&h=1200&fit=crop"
+    "image": "/potVisage.png"
   },
   {
     "id": 39,
     "name": "FOURMI",
     "dimensions": "40cm",
     "quantity": 10,
-    "image": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=1200&h=1200&fit=crop"
+    "image": "/fourmi.png"
   },
   {
     "id": 40,
@@ -512,21 +449,21 @@
     "name": "THE FUN ELEPHANT",
     "dimensions": "—",
     "quantity": 1,
-    "image": "https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=1200&h=1200&fit=crop"
+    "image": "/funelephant.png"
   },
   {
     "id": 44,
     "name": "THE HAPPY COW",
     "dimensions": "—",
     "quantity": 1,
-    "image": "https://images.unsplash.com/photo-1516467508483-a7212febe31a?w=1200&h=1200&fit=crop"
+    "image": "/happycow.png"
   },
   {
     "id": 45,
     "name": "FUSÉE",
     "dimensions": "—",
     "quantity": 5,
-    "image": "https://images.unsplash.com/photo-1581822261290-991b38693d1b?w=1200&h=1200&fit=crop"
+    "image": "/fusee.png"
   },
   {
     "id": 46,
@@ -537,16 +474,441 @@
   },
   {
     "id": 47,
-    "name": "TÊTE DE CHEVAL",
-    "dimensions": "—",
-    "quantity": 20,
-    "image": "https://images.unsplash.com/photo-1553696590-4b3f68898333?w=1200&h=1200&fit=crop"
+    "name": "BOULE À FACETTES",
+    "dimensions": "1.2M Diameter mirror balloon (Qté: 10) | 1.6M Diameter mirror balloon  (Qté: 20) | 2.0M Diameter mirror balloon (Qté: 20) | 1.6M Dia disco mirror balloon (Qté: 7) | 1m crowd ball with light inside (Qté: 15) | 1.5m crowd ball with light inside (Qté: 15) | 4m Snow ball  (Qté: 5)",
+    "quantity": "6 + 9 + 15",
+    "image": "/boulefacettes.png"
   },
   {
-    "id": 48,
-    "name": "LES DEUX",
-    "dimensions": "L140*H85*P80",
-    "quantity": 6,
-    "image": "https://images.unsplash.com/photo-1553696590-4b3f68898333?w=1200&h=1200&fit=crop"
+    "id": "1",
+    "name": "Plateau Rond en Rotin - Motif Mosaique Rangoli",
+    "quantity": "20",
+    "description": "Un plateau rond artisanal en rotin, orné de magnifiques motifs de mosaïque Rangoli. Fabriqué en rotin naturel avec des designs traditionnels complexes.",
+    "image": "/india/product_2025-09-12_12-24-54_68c411160e0b2.jpg",
+    "dimensions": "Diamètre : 30cm"
+  },
+  {
+    "id": "2",
+    "name": "Plateau Rectangulaire en Rotin - Motif Mosaique Rangoli Verte",
+    "quantity": "20",
+    "description": "Un plateau rectangulaire élégant en rotin avec des détails en mosaïque Rangoli vert vibrante. Artisanat durable et écologique.",
+    "image": "/india/product_2025-09-12_12-25-03_68c4111f20d7a.jpg",
+    "dimensions": "Longueur 30 x Largeur 20 x Hauteur 5 (cm)"
+  },
+  {
+    "id": "0e141a64-dd2e-4bd7-b3f6-930381a862b6",
+    "name": "Plateau Ovale en Rotin - Mosaique Rangoli Verte",
+    "quantity": "20",
+    "description": "Rehaussez votre table avec ce plateau exquis en rotin et nacre. Cette pièce artisanale allie habilement le rotin naturel à des incrustations de nacre lumineuses, créant un centre de table à la fois fonctionnel et époustouflant.",
+    "image": "/india/product_2025-09-12_12-25-11_68c41127c7239.jpg",
+    "dimensions": "Longueur 37 x Largeur 26 x Hauteur 3 (cm)"
+  },
+  {
+    "id": "f04cc67e-d873-41e8-928c-9e76ab20cb25",
+    "name": "Set de Sous-Verres en Rotin",
+    "quantity": "50",
+    "description": "Parfaits pour les amoureux de la nature, ces dessous de verre en rotin et bambou apportent un charme exotique à toute table.",
+    "image": "/india/product_2025-09-12_12-25-23_68c411338ce86.jpg",
+    "dimensions": "Diamètre 10cm"
+  },
+  {
+    "id": "0ee1632b-9e85-4b88-9ba1-67c7564ec70c",
+    "name": "Plateau en Bamboo",
+    "quantity": "30",
+    "description": "Ajoutez une ambiance décontractée et organique avec ce panier en bambou tissé main. Naturellement durable et robuste, il apporte une chaleur rustique à toute pièce.",
+    "image": "/india/product_2025-09-12_12-25-30_68c4113a7fcf1.jpg",
+    "dimensions": "Diamètre 25 x Hauteur 4 (cm)"
+  },
+  {
+    "id": "84740217-272d-467e-9244-5fab2665cd29",
+    "name": "Set de Table Rond en Jute - Green",
+    "quantity": "10",
+    "description": "Rehaussez votre intérieur avec ce set de table rond en jute artisanal. Sa texture organique et sa teinte verte apportent chaleur et style à toute pièce, impressionnant vos invités par son design à la fois beau et fonctionnel.",
+    "image": "/india/product_2025-09-12_12-25-39_68c4114323214.jpg",
+    "dimensions": "Diamètre : 30cm"
+  },
+  {
+    "id": "907dec3b-747b-4127-84db-356679f0d436",
+    "name": "Set de Table Rond en Jute - Organic",
+    "quantity": "10",
+    "description": "Ajoutez style naturel et protection avec ce set de table rond en jute artisanal. Sa texture raffinée redynamise tout espace avec un charme naturel et sophistiqué.",
+    "image": "/india/product_2025-09-12_12-25-49_68c4114d75a02.jpg",
+    "dimensions": "Diamètre : 30cm"
+  },
+  {
+    "id": "f02a64f4-2120-4c71-bb69-62e47d411993",
+    "name": "Panier Rond en Fibre Naturelle",
+    "quantity": "20",
+    "description": "Un magnifique panier en jonc de mer tressé main. Léger mais durable, Sa texture riche ajoute une ambiance rustique.",
+    "image": "/india/product_2025-09-12_12-25-58_68c41156ee6c1.jpg",
+    "dimensions": "Diamètre 21 x Hauteur 29 (cm)"
+  },
+  {
+    "id": "3b1b3cab-d989-493d-8740-c7ed38a30dd8",
+    "name": "Panier en Fibre Naturelle",
+    "quantity": "15",
+    "description": "Des paniers-cadeaux artisanaux, finement tressés pour une résistance et une durabilité optimales. Naturellement légers et spacieux, ils allient modernité et portabilité pratique. Des tailles personnalisées disponibles pour s'adapter à tous les besoins. Un souvenir intemporel et fonctionnel.",
+    "image": "/india/product_2025-09-12_16-49-48_68c44f2cce5c5.jpg",
+    "dimensions": "Longueur 33 x Largeur 19 x Hauteur 15 (cm)"
+  },
+  {
+    "id": "0fb10eb4-9b64-46d4-846d-461ffb07ec6e",
+    "name": "Panier en Fibre Naturelle",
+    "quantity": "20",
+    "description": "Un magnifique panier en jonc de mer tressé main. Léger mais durable, sa texture riche ajoute une ambiance rustique.",
+    "image": "/india/product_2025-09-12_16-48-57_68c44ef9724c7.jpg",
+    "dimensions": "Diamètre 21 x Hauteur 29 (cm)"
+  },
+  {
+    "id": "229aa6e7-d368-4d32-8869-ca8cd8dc85b1",
+    "name": "Panier en Fibre Naturelle",
+    "quantity": "15",
+    "description": "Des paniers souvenirs artisanaux. Durables, légers et spacieux avec une ambiance moderne. Dotés d'anses tissées robustes et de tailles personnalisables.",
+    "image": "/india/product_2025-09-12_16-48-12_68c44eccf2032.jpg",
+    "dimensions": "Longueur 33 x Largeur 19 x Hauteur 15 (cm)"
+  },
+  {
+    "id": "e22ea4d1-7752-43b3-8760-9407167f1fa3",
+    "name": "Panier en Fibre Naturelle",
+    "quantity": "15",
+    "description": "Des paniers souvenirs artisanaux.  Durables, légers et spacieux avec une ambiance moderne. Dotés d'anses tissées robustes et de tailles personnalisables. Le cadeau fonctionnel parfait pour toute occasion.",
+    "image": "/india/product_2025-09-12_16-44-53_68c44e056f0b9.jpg",
+    "dimensions": "Longueur 33 x Largeur 19 x Hauteur 15 (cm)"
+  },
+  {
+    "id": "0a546382-16b0-4bd3-bebc-2860768db5fb",
+    "name": "Panier en Fibre Naturelle",
+    "quantity": "15",
+    "description": "Des paniers intemporels artisanaux. Des anses solides supportent le poids, tandis que le design léger et durable offre une sensation moderne. Des tailles personnalisées disponibles.",
+    "image": "/india/product_2025-09-12_16-43-38_68c44dbaf0fc9.jpg",
+    "dimensions": "Longueur 33 x Largeur 19 x Hauteur 15 (cm)"
+  },
+  {
+    "id": "9b3c7524-cd08-4d23-9f7f-1b85e3cad0f4",
+    "name": "Cabas en Fibre Naturelle",
+    "quantity": "15",
+    "description": "Un cabas plage polyvalent en demi-lune, offrant une sensation de douceur et de robustesse, doté d'une construction tissée résistante, d'anses rondes solides et d'une texture riche et rustique.",
+    "image": "/india/product_2025-09-12_16-42-44_68c44d84a6091.jpg",
+    "dimensions": "Longueur 27 x Largeur 10 x Hauteur 27 (cm)"
+  },
+  {
+    "id": "298b8450-6194-45d7-b19e-b9498d885167",
+    "name": "Cabas en Fibre Naturelle",
+    "quantity": "15",
+    "description": "Un cabas polyvalent en demi-lune, à la fois doux et robuste. Son tissage résistant, ses anses solides et sa texture riche lui confèrent une ambiance rustique et élégante.",
+    "image": "/india/product_2025-09-12_16-41-47_68c44d4ba8b28.jpg",
+    "dimensions": "Longueur 37 x Largeur 12 x Hauteur 34 (cm)"
+  },
+  {
+    "id": "1e17bfc1-9772-4580-98ed-2dc6623dc791",
+    "name": "Panier en Fibre Naturelle",
+    "quantity": "15",
+    "description": "Un magnifique panier en jonc de mer tressé main. Léger et durable, son tissage serré et sa texture riche ajoutent une touche rustique à tout espace.",
+    "image": "/india/product_2025-09-12_16-40-56_68c44d189bec6.jpg",
+    "dimensions": "Longueur 21 x Largeur 21 x Hauteur 29 (cm)"
+  },
+  {
+    "id": "282dcafc-b6f4-4a49-a759-e8c2209c16dd",
+    "name": "Corbeille en Fibre Naturelle Lot de 2",
+    "quantity": "15",
+    "description": "Un superbe ensemble de deux paniers en jonc de mer tissés main au design tropical vert. Légers mais durables. Leur texture finement tressée ajoute une ambiance rustique et naturelle à toute pièce.",
+    "image": "/india/product_2025-09-12_16-40-08_68c44ce87cf5c.jpg",
+    "dimensions": "Moyen: Longueur 10 x Largeur 8 x Hauteur 5 (cm) - Grand: Longueur 14 x Largeur 9 x Hauteur 5 (cm)"
+  },
+  {
+    "id": "e560cf85-2866-45e9-bc3a-1ce44c13cbd8",
+    "name": "Corbeille en Fibre Naturelle Lot de 3",
+    "quantity": "15",
+    "description": "Un magnifique panier en jonc de mer tressé main. Léger et durable, son tissage serré et sa texture riche ajoutent une touche rustique à tout espace.",
+    "image": "/india/product_2025-09-12_16-39-13_68c44cb12aa74.jpg",
+    "dimensions": "Petit: Longueur 20 x Largeur 20 x Hauteur 12 (cm) - Moyen: Longueur 27 x Largeur 24 x Hauteur 12 (cm) - Grand: Longueur 33 x Largeur 28 x Hauteur 12,5 (cm)"
+  },
+  {
+    "id": "d24b4a30-69d0-4cd0-a315-2e75251b94f1",
+    "name": "Corbeille en Rotin Lot de 3",
+    "quantity": "15",
+    "description": "Un ensemble de trois magnifiques paniers en jonc de mer tressés main. Légers et durables. Leur texture riche et finement tissée ajoute une ambiance rustique.",
+    "image": "/india/product_2025-09-12_16-36-48_68c44c2058e66.jpg",
+    "dimensions": "Petit: Longueur 20 x Largeur 20 x Hauteur 12 (cm) - Moyen: Longueur 27 x Largeur 24 x Hauteur 12 (cm) - Grand: Longueur 35,5 x Largeur 25,5 x Hauteur 12,5 (cm)"
+  },
+  {
+    "id": "5bd6c676-d127-411b-b965-66c234de6452",
+    "name": "Corbeille en Fibre Naturelle Lot de 3",
+    "quantity": "15",
+    "description": "Un magnifique panier en jonc de mer tressé main au design Tropical Vert. Léger et durable, sa texture riche et finement tissée ajoute une ambiance rustique.",
+    "image": "/india/product_2025-09-12_16-35-35_68c44bd7712b8.jpg",
+    "dimensions": "Petit: Longueur 20 x Largeur 20 x Hauteur 12 (cm) - Moyen: Longueur 27 x Largeur 24 x Hauteur 12 (cm) - Grand: Longueur 33 x Largeur 28 x Hauteur 12,5 (cm)"
+  },
+  {
+    "id": "4678a2b2-76f2-41b0-936d-c4e81388de77",
+    "name": "Seagrass Lid Box - Medium",
+    "quantity": "15",
+    "description": "Une superbe boîte en jonc de mer tressée main avec couvercle. Arborant un motif de paon. Légère et durable avec une texture rustique riche, elle s'intègre avec élégance dans toute pièce.",
+    "image": "/india/product_2025-09-12_16-34-55_68c44bafe0b58.jpg",
+    "dimensions": "Longueur 24 x Largeur 18 x Hauteur 11 (cm)"
+  },
+  {
+    "id": "974f9aac-bd90-491c-93b6-3fcb7cac1d3c",
+    "name": "Seagrass Organiser Tray",
+    "quantity": "15",
+    "description": "Un magnifique panier en jonc de mer tressé main. Léger et durable. Sa texture finement tissée ajoute une ambiance rustique.",
+    "image": "/india/product_2025-09-12_16-34-17_68c44b895288c.jpg",
+    "dimensions": "Longueur 22 x Largeur 16 x Hauteur 9 (cm)"
+  },
+  {
+    "id": "2ac47adf-3c7e-4bca-b72d-6c845b506d9b",
+    "name": "Seagrass Lid Box - Large",
+    "quantity": "15",
+    "description": "Une magnifique boîte en jonc de mer tressée main avec couvercle. Arborant un motif de branches blanches. Légère et durable avec une texture rustique riche, elle s'intègre avec élégance dans toute pièce.",
+    "image": "/india/product_2025-09-12_16-32-31_68c44b1fa4ca5.jpg",
+    "dimensions": "Longueur 28 x Largeur 23 x Hauteur 16 (cm)"
+  },
+  {
+    "id": "1d94503d-5b59-48e0-afeb-9337812f6e75",
+    "name": "Seagrass Tissue Box",
+    "quantity": "15",
+    "description": "Une superbe boîte en jonc de mer tissée main avec couvercle, dans une nuance beige polyvalente. Parfaite pour un rangement stylisé dans votre salle de bain ou votre salon. Naturellement durable avec une texture finement tressée.",
+    "image": "/india/product_2025-09-12_16-32-08_68c44b08a0992.jpg",
+    "dimensions": "Longueur 21 x Largeur 14 x Hauteur 12 (cm)"
+  },
+  {
+    "id": "4c6c1e3f-905b-4590-8ad9-ed1d542d5ccd",
+    "name": "LEAF SHAPE Rattan Wall Mirror",
+    "quantity": "15",
+    "description": "Un miroir bohème naturel en forme de feuille pour décorer vos murs. Fait main en rotin et en bambou, cette pièce unique allie beauté fonctionnelle et chaleur organique à toute pièce.",
+    "image": "/india/product_2025-09-12_16-31-38_68c44aea56098.jpg",
+    "dimensions": "Longueur 100 x Largeur 45 (cm)"
+  },
+  {
+    "id": "cda90489-d523-4ab1-8bca-bc570f26e59f",
+    "name": "Wall Mirror | Rattan Mirror",
+    "quantity": "15",
+    "description": "Un miroir unique en rotin artisanal qui allie fonctionnalité et beauté naturelle. Parfait pour ajouter une chaleur organique et de la texture à n'importe quelle pièce, il peut être accroché ou posé sur un support. Un cadeau captivant et apprécié pour toute occasion.",
+    "image": "/india/product_2025-09-12_16-31-15_68c44ad387067.jpg",
+    "dimensions": "Diamètre : 50cm x Hauteur : 4cm"
+  },
+  {
+    "id": "ef32e650-25f8-4104-b9ef-81a45b7c1faa",
+    "name": "Rattan Wall Mirror | Bamboo Mirrors",
+    "quantity": "15",
+    "description": "Un miroir unique en rotin artisanal qui allie beauté naturelle et fonctionnalité. Il apporte chaleur organique et texture à toute pièce. Peut être accroché ou posé sur un support. Un cadeau parfait et captivant pour toute occasion.",
+    "image": "/india/product_2025-09-12_16-30-41_68c44ab1b06fa.jpg",
+    "dimensions": "Diamètre : 65cm x Hauteur : 4cm"
+  },
+  {
+    "id": "8b40e486-8433-4394-a70f-fb35ceabed0d",
+    "name": "Rattan Wall Mirror | Boho Wall Mirror",
+    "quantity": "15",
+    "description": "Un miroir unique en rotin artisanal. Il ajoute beauté naturelle et fonctionnalité à toute pièce. Peut être accroché ou posé. Le cadeau coup de cœur idéal pour toute occasion.",
+    "image": "/india/product_2025-09-12_16-30-25_68c44aa1c2a71.jpg",
+    "dimensions": "Longueur 72 x Largeur 50x Hauteur 3 (cm)"
+  },
+  {
+    "id": "1b70315e-a885-4714-a24e-8bdff5a33e14",
+    "name": "Cotton Laundry Storage Basket",
+    "quantity": "15",
+    "description": "Un panier polyvalent en jute et corde de coton. Idéal pour ranger les jouets, les couvertures ou le linge dans n'importe quelle pièce. Fabriqué à partir de matériaux 100% naturels et doux.",
+    "image": "/india/product_2025-09-12_16-29-42_68c44a76d32ee.jpg",
+    "dimensions": "Longueur 16 x Largeur 16 x Hauteur 12 (cm)"
+  },
+  {
+    "id": "5ca2fd4c-8513-4167-8179-0efcc3983f22",
+    "name": "Wicker Laundry Basket With Lid",
+    "quantity": "15",
+    "description": "Un panier à linge en osier tissé à main avec couvercle, en couleur lime et beige. Ce panier durable et polyvalent apporte une ambiance moderne et organique à votre intérieur.",
+    "image": "/india/product_2025-09-12_16-29-10_68c44a566d2cc.jpg",
+    "dimensions": "Diamètre : 33cm x Hauteur : 37cm"
+  },
+  {
+    "id": "25026e6d-78dc-4f52-9eb7-601e8d28e88f",
+    "name": "Seagrass Dustbin | Waste Bin Basket",
+    "quantity": "30",
+    "description": "Une poubelle artisanale et écologique en jonc de mer. Finement tressée pour une solidité optimale et zéro fuite. Légère, spacieuse et naturellement mignonne, elle allie rangement et style. Des tailles personnalisées sont disponibles.",
+    "image": "/india/product_2025-09-12_16-27-33_68c449f5cec81.jpg",
+    "dimensions": "Longueur 26 x Largeur supérieure 26 x Hauteur 29 (cm)"
+  },
+  {
+    "id": "7571cfa0-5dee-4c97-99d7-94f21f248dea",
+    "name": "Seagrass Dustbin | Waste Bin Basket",
+    "quantity": "30",
+    "description": "Une poubelle artisanale et écologique en jonc de mer. Finement tressée pour une solidité optimale et zéro fuite. Légère, spacieuse et naturellement mignonne, elle allie rangement et style. Des tailles personnalisées sont disponibles.",
+    "image": "/india/product_2025-09-12_16-27-05_68c449d95126f.jpg",
+    "dimensions": "Longueur 26 x Largeur supérieure 26 x Hauteur 25 (cm)"
+  },
+  {
+    "id": "47502ad1-7eed-4511-b5f1-18d41ea332c7",
+    "name": "Seagrass Plant & Storage Baskets Set of 3",
+    "quantity": "10",
+    "description": "Un indispensable pour les amoureux des plantes. Ce panier multicolore dispose d'une anse pratique pour déplacer vos plantes et d'un design résistant et finement tissé.",
+    "image": "/india/product_2025-09-12_16-26-50_68c449ca0863c.jpg",
+    "dimensions": "Diamètre: Petit 25cm - Moyen 30cm - Grand 35cm"
+  },
+  {
+    "id": "9f36fbfd-d8fa-442c-b7e0-a0de76180955",
+    "name": "Seagrass Plant & Storage Baskets Natural",
+    "quantity": "15",
+    "description": "Un indispensable pour les amateurs de plantes. Ce panier beige naturel est doté d'une anse pratique pour déplacer facilement vos plantes au soleil. Résistant et finement tissé.",
+    "image": "/india/product_2025-09-12_16-26-11_68c449a3ce01f.jpg",
+    "dimensions": "Diamètre: 25cm"
+  },
+  {
+    "id": "e0fac6cc-bd48-47c7-8888-c31a0ac7126b",
+    "name": "Seagrass Plant & Storage Baskets Set Of 3",
+    "quantity": "15",
+    "description": "Un indispensable pour les amateurs de plantes. Ce panier blanc est doté d'une anse pratique pour déplacer vos plantes afin qu'elles profitent du soleil. Résistant et finement tissé.",
+    "image": "/india/product_2025-09-12_16-25-43_68c4498707242.jpg",
+    "dimensions": "Diamètre:   Petit 25cm - Moyen 30cm - Grand 35cm"
+  },
+  {
+    "id": "cea6a662-5f60-452f-b341-adbd368164ec",
+    "name": "Planter & Storage Baskets - Set of 2",
+    "quantity": "15",
+    "description": "Des paniers en crochet artisanaux, disponibles en beige et vert. Légers, écologiques et durables, ils ajoutent une touche moderne et chaleureuse à votre domicile ou bureau.",
+    "image": "/india/product_2025-09-12_16-24-27_68c4493b6c8f6.jpg",
+    "dimensions": "Diamètre: 15cm"
+  },
+  {
+    "id": "800b30a1-f5c9-48bd-bfcb-7230c44d1444",
+    "name": "Crochet Storage Baskets Set Of 3",
+    "quantity": "15",
+    "description": "Un ensemble de trois paniers utilitaires artisanaux de couleur verte (S, M, L). Légers, écologiques et durables, apportant une ambiance moderne et chaleureuse à votre décoration. Des tailles personnalisées sont disponibles.",
+    "image": "/india/product_2025-09-12_16-23-56_68c4491c7d122.jpg",
+    "dimensions": "Diamètre: Petit 15cm - Moyen 20cm - Grand 25cm"
+  },
+  {
+    "id": "96f5439f-e6e5-492e-9f9e-a1056f5b643f",
+    "name": "Wicker Modular Kitchen Basket | Pull-Out Basket with Double Partition",
+    "quantity": "30",
+    "description": "Un panier extensible durable en osier pour votre cuisine modulaire. Doté d'un cadre robuste en hêtre, de trois compartiments et d'un système de verrouillage. Dans une couleur beige intemporelle.",
+    "image": "/india/product_2025-09-12_16-23-24_68c448fc6341e.jpg",
+    "dimensions": ""
+  },
+  {
+    "id": "a4f74891-3610-4e9d-b7c7-146a248104c7",
+    "name": "Bamboo Pendant Lamp",
+    "quantity": "5",
+    "description": "Un luminaire pendentif moderne en bambou au design à tissage ouvert. Cet abat-jour boho diffuse une chaleur douce et texturée, ajoutant une touche de luxe à tout intérieur. Inclut l'abat-jour, le support et le matériel de fixation (ampoule non incluse). Retours non acceptés.",
+    "image": "/india/product_2025-09-12_16-22-57_68c448e17eac1.jpg",
+    "dimensions": ""
+  },
+  {
+    "id": "4d529188-8a29-4935-a389-31e06e738af0",
+    "name": "Raffia Pendant Lamp | Paper Lamp",
+    "quantity": "5",
+    "description": "Un luminaire pendentif moderne en papier. Son design à tissage ouvert diffuse une lumière douce et accueillante, ajoutant une chaleur texturée et une touche de luxe à toute pièce. Inclut l'abat-jour, le support et le matériel de fixation (ampoule non incluse). Retours non acceptés.",
+    "image": "/india/product_2025-09-12_16-22-39_68c448cf24e73.jpg",
+    "dimensions": "Diamètre: 31cm x Hauteur: 48cm"
+  },
+  {
+    "id": "b3c4ad77-69e3-452d-9c63-c0ab53710be8",
+    "name": "Bamboo Lampshades",
+    "quantity": "10",
+    "description": "Voici un luminaire pendentif moderne en bambou. Son design à tissage ouvert projette une lueur douce et accueillante, ajoutant une chaleur texturée et une touche de luxe à toute pièce. L'ensemble comprend toutes les fixations (ampoule non inclue).",
+    "image": "/india/product_2025-09-12_16-22-18_68c448ba0bb9e.jpg",
+    "dimensions": ""
+  },
+  {
+    "id": "f3cb13b0-5d64-4399-84e8-56b2a4e321ea",
+    "name": "Bamboo Lights",
+    "quantity": "10",
+    "description": "Un luminaire pendent moderne en bambou. Son design à tissage ouvert diffuse une lumière douce et chaleureuse, ajoutant une texture chaleureuse et luxueuse à toute pièce. Inclut le luminaire et toutes les fixations (ampoule non incluse). Retours non acceptés.",
+    "image": "/india/product_2025-09-12_16-21-54_68c448a2ed69d.jpg",
+    "dimensions": ""
+  },
+  {
+    "id": "78f9fb30-2d33-41d6-8fe6-24af00b6cb1c",
+    "name": "Handloom Cotton Cushion Cover",
+    "quantity": "30",
+    "description": "Rehaussez votre intérieur avec nos housses de coussin en coton tissé main. Méticuleusement confectionnées dans un tissu ultra-doux et durable, dotées de fermetures éclair discrètes, d'un entretien lavable en machine et d'un design moderne.",
+    "image": "/india/product_2025-09-12_16-20-16_68c448405fd40.jpg",
+    "dimensions": ""
+  },
+  {
+    "id": "eea5c21a-3aff-4f2c-927d-0115ca33ce7f",
+    "name": "Handloom Cotton Cushion Cover",
+    "quantity": "30",
+    "description": "Rehaussez votre intérieur avec nos housses de coussin en coton tissé main. Méticuleusement confectionnées pour allier élégance et confort, elles sont composées d'un tissu ultra-doux et durable arborant des motifs inspirés de l'esprit bohème.",
+    "image": "/india/product_2025-09-12_16-17-56_68c447b43f365.jpg",
+    "dimensions": "Longueur 16 x Largeur 16 (cm)"
+  },
+  {
+    "id": "5b9e462b-9f8b-4170-8675-3923ca5c30dd",
+    "name": "Bamboo Storage Cabinet For Kichen & Dining Room",
+    "quantity": "8",
+    "description": "Une armoire de rangement polyvalente en rotin qui s'adapte parfaitement à la cuisine comme à la salle à manger. Fabriquée à partir de bois de haute qualité et de matériaux naturels, avec son design élégant et sa facilité d'utilisation immédiate, elle ajoute une fonctionnalité sophistiquée à tout espace.",
+    "image": "/india/product_2025-09-12_16-16-48_68c4477008348.jpg",
+    "dimensions": "Longueur 83 x Largeur 47 x Hauteur 86 (cm)"
+  },
+  {
+    "id": "e737f378-f2ab-4b10-9346-df74d4734d4b",
+    "name": "Soho Bamboo Swing",
+    "quantity": "5",
+    "description": "Voici une balançoire en bambou tissée à la main, conçue pour toutes les saisons. Alliant confort et élégance, elle est parfaite pour les porches ou les terrasses grâce à son dossier soutenant et ses accoudoirs au design moderne et épuré. Fabriquée de manière durable, résistante à la rouille et prête à l'emploi.",
+    "image": "/india/product_2025-09-12_16-16-05_68c4474550f21.jpg",
+    "dimensions": "Largeur 103 x Profondeur 76 x Hauteur 127 (cm)"
+  },
+  {
+    "id": "0fed238d-13f5-431f-a51b-0e7f42d37c12",
+    "name": "Tapis Rond en Jute",
+    "quantity": "10",
+    "description": "Fabriqués artisanalement en Inde selon des techniques traditionnelles, ces tapis ronds tissés main allient des motifs intemporels à une durabilité moderne.",
+    "image": "/india/product_2025-09-12_16-15-48_68c447345eebd.jpg",
+    "dimensions": "Diamètre 150 cm"
+  },
+  {
+    "id": "ce3d7c22-f821-44dd-9440-a4e354ee037e",
+    "name": "Tapis Rond en Jute",
+    "quantity": "10",
+    "description": "Un tapis en jute polyvalent et tissé à la main. Son design en fibre naturelle s'intègre parfaitement à une décoration contemporaine, bohème ou de transition. Méticuleusement confectionné avec un poil bas de 0,21 pouce pour un look épuré.",
+    "image": "/india/product_2025-09-12_16-15-42_68c4472e465ac.jpg",
+    "dimensions": "150 cm"
+  },
+  {
+    "id": "fc5cf5e7-b544-4fbe-ad99-b5a872f878f0",
+    "name": "Tapis Rond en Jute - PETUNIA",
+    "quantity": "10",
+    "description": "Apportez une touche naturelle à votre intérieur avec nos tapis en jute teints naturellement et fabriqués artisanalement. Conçus en Inde avec un design tressé moderne, ils ajoutent une ambiance chaleureuse et cosy à toute pièce.",
+    "image": "/india/product_2025-09-12_16-14-55_68c446ffb7c92.jpg",
+    "dimensions": "150 cm"
+  },
+  {
+    "id": "79f9b26b-a48c-45f3-8521-285b98c9b45a",
+    "name": "Tapis Rond en Jute - STEIN",
+    "quantity": "10",
+    "description": "Fabriqués artisanalement en Inde selon des techniques traditionnelles, ces tapis ronds tissés à la main allient des motifs intemporels à une durabilité moderne.",
+    "image": "/india/product_2025-09-12_16-14-22_68c446de53ee5.jpg",
+    "dimensions": "150 cm"
+  },
+  {
+    "id": "ff85fc21-a292-46ff-bcef-84f144568284",
+    "name": "Tapis Rond en Jute - BRENDA",
+    "quantity": "10",
+    "description": "Tapis en jute tissé main à la texture authentique et riche. Ses fibres durables et résistantes aux UV ne se décolorent pas, ce qui le rend idéal pour les pièces très fréquentées en intérieur ou les espaces extérieurs couverts. Biologique, durable et fabriqué en Inde selon des pratiques de commerce équitable.",
+    "image": "/india/product_2025-09-12_16-14-00_68c446c81b9ba.jpg",
+    "dimensions": "150 cm"
+  },
+  {
+    "id": "ae2afdaa-c94c-43a4-bf8d-cc981de459a4",
+    "name": "Tapis Rond en Jute - VIENNA",
+    "quantity": "10",
+    "description": "Un tapis 100% jute naturel à la douce lueur dorée, tissé à la main pour une texture unique et une grande durabilité. Son design neutre et polyvalent s'adapte à tous les styles de décoration, en intérieur comme en extérieur couvert.",
+    "image": "/india/product_2025-09-12_16-13-16_68c4469c84485.jpg",
+    "dimensions": "150 cm"
+  },
+  {
+    "id": "6f7a9e73-6705-476c-b612-05a192818713",
+    "name": "Tapis Rond en Jute",
+    "quantity": "10",
+    "description": "Apportez la nature à l'intérieur avec nos tapis en jute teints naturellement et fabriqués à la main. Conçus en Inde avec un design tressé moderne, ils ajoutent une ambiance chaleureuse et cosy à toute pièce.",
+    "image": "/india/product_2025-09-12_16-07-31_68c445434287d.jpg",
+    "dimensions": "150 cm"
+  },
+  {
+    "id": "d1d2836c-2513-4fd4-be2a-f2cbdba69a8e",
+    "name": "Tapis Rond en Jute",
+    "quantity": "10",
+    "description": "Un tapis rond tissé à main à partir de 50% de jute et 50% de coton, artisanat indonésien. Cette pièce unique et écologique ajoute une élégance bohème à toute pièce. Mesure 90 cm de diamètre.",
+    "image": "/india/product_2025-09-12_16-07-21_68c445392fd9e.jpg",
+    "dimensions": "150 cm"
   }
 ]

@@ -149,6 +149,18 @@ export default function CataloguePage() {
                     {/* Divider */}
                     <div className="w-16 h-px bg-[#D4AF37] my-3 opacity-0 animate-[expandWidth_0.8s_ease-out_0.4s_forwards]" />
                     
+                    {/* Price (for new products) */}
+                    {product.price && (
+                      <div className="mb-4 opacity-0 animate-[slideUp_0.8s_ease-out_0.45s_forwards]">
+                        <div className="font-montserrat text-[10px] font-light tracking-widest uppercase text-[#2A2A2A] mb-2">
+                          Prix
+                        </div>
+                        <div className="font-cormorant text-3xl lg:text-4xl font-light text-[#D4AF37] tracking-wide">
+                          {product.price}
+                        </div>
+                      </div>
+                    )}
+                    
                     {/* Specifications Section */}
                     {hasSpecs && (
                       <div className="mb-4 opacity-0 animate-[slideUp_0.8s_ease-out_0.5s_forwards]">
@@ -210,8 +222,8 @@ export default function CataloguePage() {
                       </div>
                     )}
                     
-                    {/* Quantity */}
-                    {!hasMultipleDimensions && (
+                    {/* Quantity - Only show for products WITHOUT price */}
+                    {!hasMultipleDimensions && !product.price && (
                       <div className={`${hasDimensions || hasSpecs ? 'mt-4 pt-4 border-t border-[#2A2A2A]/10' : 'mt-4'} opacity-0 animate-[slideUp_0.8s_ease-out_0.6s_forwards]`}>
                         <div className="font-montserrat text-[10px] font-light tracking-widest uppercase text-[#2A2A2A] mb-2">
                           Quantité disponible
@@ -270,6 +282,18 @@ export default function CataloguePage() {
                     {/* Divider */}
                     <div className="w-16 h-px bg-[#D4AF37] my-3 opacity-0 animate-[expandWidth_0.8s_ease-out_0.4s_forwards]" />
                     
+                    {/* Price (for new products) */}
+                    {product.price && (
+                      <div className="mb-4 opacity-0 animate-[slideUp_0.8s_ease-out_0.45s_forwards]">
+                        <div className="font-montserrat text-[10px] font-light tracking-widest uppercase text-[#2A2A2A] mb-2">
+                          Prix
+                        </div>
+                        <div className="font-cormorant text-3xl lg:text-4xl font-light text-[#D4AF37] tracking-wide">
+                          {product.price}
+                        </div>
+                      </div>
+                    )}
+                    
                     {/* Specifications Section */}
                     {hasSpecs && (
                       <div className="mb-4 opacity-0 animate-[slideUp_0.8s_ease-out_0.5s_forwards]">
@@ -331,8 +355,8 @@ export default function CataloguePage() {
                       </div>
                     )}
                     
-                    {/* Quantity */}
-                    {!hasMultipleDimensions && (
+                    {/* Quantity - Only show for products WITHOUT price */}
+                    {!hasMultipleDimensions && !product.price && (
                       <div className={`${hasDimensions || hasSpecs ? 'mt-4 pt-4 border-t border-[#2A2A2A]/10' : 'mt-4'} opacity-0 animate-[slideUp_0.8s_ease-out_0.6s_forwards]`}>
                         <div className="font-montserrat text-[10px] font-light tracking-widest uppercase text-[#2A2A2A] mb-2">
                           Quantité disponible
