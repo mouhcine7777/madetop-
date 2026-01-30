@@ -37,7 +37,7 @@
     {
       "id": 6,
       "name": "NOUVELLE PETITE TABLE D'APPOINT",
-      "dimensions": "H: 43cm × Base: 22cm × Plateau: 40cm",
+      "dimensions": "H: 43cm × Base: 22cm × Plateau: 46cm",
       "quantity": 15,
       "image": "/table-appoint.jpg"
     },
@@ -72,7 +72,7 @@
     {
       "id": 11,
       "name": "IDYLLE",
-      "dimensions": "Bout de canapé: H 49 × Ø 50cm | Desserte: H 65 × Ø 50cm",
+      "dimensions": "Bout de canapé: H 49 × Ø 50cm | Desserte: H 60 × Ø 90cm",
       "quantity": 5,
       "image": "/idylle.png"
     },
@@ -123,7 +123,7 @@
       "name": "CHAISE VINTAGE",
       "dimensions": "L: 54cm × H: 80cm × P: 60cm",
       "quantity": 10,
-      "image": "https://images.unsplash.com/photo-1503602642458-232111445657?w=1200&h=1200&fit=crop"
+      "image": "/chaise-vintage.png"
     },
     {
       "id": 19,
@@ -137,14 +137,14 @@
       "name": "INFINI",
       "dimensions": "L: 260cm × H: 97cm × P: 40cm",
       "quantity": 3,
-      "image": "https://images.unsplash.com/photo-1554995207-c18c203602cb?w=1200&h=1200&fit=crop"
+      "image": "/infini.png"
     },
     {
       "id": 21,
       "name": "ELINE",
       "dimensions": "45×45×45cm / 38×36×38cm",
       "quantity": 12,
-      "image": "https://images.unsplash.com/photo-1598300188042-2f31e8b49ef5?w=1200&h=1200&fit=crop"
+      "image": "/eline.png"
     },
     {
       "id": 22,
@@ -172,7 +172,7 @@
       "name": "CAGE OISEAU",
       "dimensions": "H: 90cm",
       "quantity": 10,
-      "image": "https://images.unsplash.com/photo-1535591273668-578e31182c4f?w=1200&h=1200&fit=crop"
+      "image": "/cage.png"
     },
     {
       "id": 26,
@@ -200,7 +200,7 @@
       "name": "HERCULE",
       "dimensions": "—",
       "quantity": 1,
-      "image": "https://images.unsplash.com/photo-1578022761797-b8636ac1773c?w=1200&h=1200&fit=crop"
+      "image": "/hercule.png"
     },
     {
       "id": 30,
@@ -221,21 +221,21 @@
       "name": "TORTUE POT",
       "dimensions": "40 × 60 × 35cm",
       "quantity": 50,
-      "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=1200&h=1200&fit=crop"
+      "image": "/tortuepot.png"
     },
     {
       "id": 33,
       "name": "OPERA",
       "dimensions": "H 150cm × Ø 65cm (Qté: 6) | H 130cm × Ø 65cm (Qté: 9) | H 80cm × Ø 65cm (Qté: 15)",
       "quantity": "6 + 9 + 15",
-      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&h=1200&fit=crop"
+      "image": "/opera.png"
     },
     {
       "id": 34,
       "name": "SAINT BARTH",
-      "dimensions": "H: 150cm × Ø haut: 40cm × Ø bas: 60cm",
+      "dimensions": "H: 150cm × Ø haut: 40cm × Ø bas: 70cm",
       "quantity": 5,
-      "image": "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?w=1200&h=1200&fit=crop"
+      "image": "/saintbarth.png"
     },
     {
       "id": 35,
@@ -277,21 +277,21 @@
       "name": "PINGOUAIN",
       "dimensions": "L: 31cm × H: 38cm",
       "quantity": 30,
-      "image": "https://images.unsplash.com/photo-1551244072-5d12893278ab?w=1200&h=1200&fit=crop"
+      "image": "/pingouain.png"
     },
     {
       "id": 41,
       "name": "SCULPTURE BONBON",
       "dimensions": "H: 90cm",
       "quantity": 1,
-      "image": "https://images.unsplash.com/photo-1582740116778-8b8a0f3b01e4?w=1200&h=1200&fit=crop"
+      "image": "/bonbon.png"
     },
     {
       "id": 42,
       "name": "BULL DOG",
       "dimensions": "—",
       "quantity": 2,
-      "image": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=1200&h=1200&fit=crop"
+      "image": "/bulldog.png"
     },
     {
       "id": 43,
@@ -319,7 +319,7 @@
       "name": "KING KONG",
       "dimensions": "H: 125cm",
       "quantity": 5,
-      "image": "https://images.unsplash.com/photo-1551982405-7c7bef62e228?w=1200&h=1200&fit=crop"
+      "image": "/kigkong.png"
     },
     {
       "id": 47,
